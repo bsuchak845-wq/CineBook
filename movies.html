@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies - CineBook</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script src="js/theme.js"></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/movie-data.js" defer></script>
+    <script src="js/store.js" defer></script>
+    <script src="js/movies.js" defer></script>
+    <script src="js/wishlist.js" defer></script>
+    <script src="js/slider-gallery.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-film"></i>
+                    <span>CineBook</span>
+                </div>
+                <div class="nav-menu" id="primary-navigation">
+                <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="movies.html" class="nav-link" aria-current="page">Movies</a></li>
+                <li><a href="theaters.html" class="nav-link">Theaters</a></li>
+                <li><a href="offers.html" class="nav-link">Offers</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="pages">
+                    <a href="login.html" class="btn-login">Login</a>
+                    <a href="register.html" class="btn-register">Register</a>
+                </div>
+                </div>
+                <button id="themeToggleBtn" class="theme-btn" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+                    <i class="fas fa-moon theme-icon theme-icon-moon" aria-hidden="true"></i>
+                    <i class="fas fa-sun theme-icon theme-icon-sun" aria-hidden="true"></i>
+                </button>
+                <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+    </header>
+    <section class="movies-banner">
+    <div class="movies-banner-content">
+        <h1>Movies Collection</h1>
+        <p>
+            Discover the latest blockbuster movies and book your tickets online.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="movie-search">
+    <div class="search-container">
+        <div class="search-bar">
+            <input type="text" placeholder="Search movies by name...">
+            <button class="search-btn">
+                <i class="fas fa-search"></i> Search
+            </button>
+        </div>
+        <div class="filter-row">
+            <div class="filter-box">
+                <label>Genre:</label>
+                <select>
+                    <option>All Genres</option>
+                    <option>Action</option>
+                    <option>Adventure</option>
+                    <option>Comedy</option>
+                    <option>Drama</option>
+                    <option>Horror</option>
+                </select>
+            </div>
+
+            <div class="filter-box">
+                <label>Language:</label>
+
+                <select>
+                    <option>All Languages</option>
+                    <option>English</option>
+                    <option>Hindi</option>
+                    <option>Gujarati</option>
+                </select>
+            </div>
+
+            <div class="filter-box">
+                <label>Sort By:</label>
+                <select>
+                    <option>Rating</option>
+                    <option>Newest</option>
+                    <option>A-Z</option>
+                </select>
+            </div>
+            <button class="reset-btn">
+                <i class="fas fa-rotate-right"></i> Reset
+            </button>
+            <button type="button" class="reset-btn wishlist-filter-btn" id="wishlist-filter-btn" aria-pressed="false">
+                <span aria-hidden="true">&hearts;</span> My Wishlist (<span id="wishlist-count">0</span>)
+            </button>
+        </div>
+    </div>
+
+</section>
+<section class="movie section">
+    <div class="movie-grid">
+
+        <div class="movie-card">
+            <div class="movie-image">
+                <img src="https://wallpaperaccess.com/full/21158959.jpg" alt="Chhaava">
+            </div>
+
+            <div class="movie-info">
+                <h3>Chhaava</h3>
+                <p>Historical • 2h 35m</p>
+
+                <div class="movie-actions">
+                    <a href="booking.html" class="book-btn">Book Ticket</a>
+                    <a href="#" class="details-btn">View Details</a>
+                </div>
+            </div>
+        </div>
+
+        
+        
+<div class="movie-card"
+     data-genre="Comedy"
+     data-language="Hindi"
+     data-duration="2h 20m"
+     data-rating="Not available"
+     data-release-date="6 June 2025">
+    <div class="movie-image">
+        <img src="https://m.media-amazon.com/images/M/MV5BZmIzMThjNTYtNjkwZi00NmM3LTliNGItZWIxYTUwMGU1YzM0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+             alt="Housefull 5">
+    </div>
+
+    <div class="movie-info">
+        <h3>Housefull 5</h3>
+        <p>Comedy • 2h 20m</p>
+
+        <div class="movie-actions">
+            <a href="booking.html" class="book-btn">Book Ticket</a>
+            <a href="#" class="details-btn">View Details</a>
+        </div>
+    </div>
+</div>
+
+
+        <div class="movie-card">
+            <div class="movie-image">
+                <img src="https://m.media-amazon.com/images/M/MV5BMDQ3OTFkNzUtYjM4OC00ZGFlLTliZTEtMTNiY2U2YzVkNDg3XkEyXkFqcGc@._V1_.jpg" alt="Jolly LLB 3">
+            </div>
+
+            <div class="movie-info">
+                <h3>Jolly LLB 3</h3>
+                <p>Drama • 2h 25m</p>
+
+                <div class="movie-actions">
+                    <a href="booking.html" class="book-btn">Book Ticket</a>
+                    <a href="#" class="details-btn">View Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="movie-card">
+            <div class="movie-image">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.A5_p7l6LXfWVRdb9XE3h4gHaKJ?r=0&w=1350&h=1850&rs=1&pid=ImgDetMain&o=7&rm=3" alt="War 2">
+            </div>
+
+            <div class="movie-info">
+                <h3>War 2</h3>
+                <p>Action • 2h 45m</p>
+
+                <div class="movie-actions">
+                    <a href="booking.html" class="book-btn">Book Ticket</a>
+                    <a href="#" class="details-btn">View Details</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="movie section">
+    <div class="movie-grid">
+
+
+<div class="movie-card">
+    <div class="movie-image">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.eIT34NIOsBlCL4Uol-fDGAHaKv?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Avatar: The Way of Water">
+    </div>
+
+    <div class="movie-info">
+        <h3>Avatar: The Way of Water</h3>
+        <p>Sci-Fi • Adventure • 3h 12m</p>
+
+        <div class="movie-actions">
+            <a href="booking.html" class="book-btn">Book Ticket</a>
+            <a href="#" class="details-btn">View Details</a>
+        </div>
+    </div>
+</div>
+
+<div class="movie-card">
+    <div class="movie-image">
+        <img src="https://wallpaperbat.com/img/879405-textless-avengers-endgame-poster-with-an-extended-top-for-phone-wallpaper.jpg" alt="Avengers: Endgame">
+    </div>
+
+    <div class="movie-info">
+        <h3>Avengers: Endgame</h3>
+        <p>Superhero • Action • 3h 01m</p>
+
+        <div class="movie-actions">
+            <a href="booking.html" class="book-btn">Book Ticket</a>
+            <a href="#" class="details-btn">View Details</a>
+        </div>
+    </div>
+</div>
+
+
+<div class="movie-card">
+    <div class="movie-image">
+        <img src="https://images7.alphacoders.com/139/thumb-1920-1396586.jpg" alt="Mission Impossible">
+    </div>
+
+    <div class="movie-info">
+        <h3>Mission: Impossible</h3>
+        <p>Action • Thriller • 2h 43m</p>
+
+        <div class="movie-actions">
+            <a href="booking.html" class="book-btn">Book Ticket</a>
+            <a href="#" class="details-btn">View Details</a>
+        </div>
+    </div>
+</div>
+
+<div class="movie-card">
+    <div class="movie-image">
+        <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a58a7719-0dcf-4e0b-b7bb-d2b725dbbb8e/df4ny9z-1d4723ce-a009-48f5-8225-c29a0bbd976d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2E1OGE3NzE5LTBkY2YtNGUwYi1iN2JiLWQyYjcyNWRiYmI4ZVwvZGY0bnk5ei0xZDQ3MjNjZS1hMDA5LTQ4ZjUtODIyNS1jMjlhMGJiZDk3NmQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.FIWQP5ADrL5k5hRFPShprrB1HK36hjXKZYpUPu3z4K8" alt="Jurassic World Dominion">
+    </div>
+
+    <div class="movie-info">
+        <h3>Jurassic World Dominion</h3>
+        <p>Adventure • Sci-Fi • 2h 27m</p>
+
+        <div class="movie-actions">
+            <a href="booking.html" class="book-btn">Book Ticket</a>
+            <a href="#" class="details-btn">View Details</a>
+        </div>
+    </div>
+</div>
+</div>
+</section>
+
+<section class="movie section">
+    <div class="movie-grid">
+<div class="movie-card">
+    <div class="movie-image">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.a3j5suyJv6aFC0O9ZAkWrwHaJv?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chal Jeevi Laiye">
+    </div>
+
+    <div class="movie-info">
+        <h3>Chal Jeevi Laiye</h3>
+        <p>Family • Drama • 2h 26m</p>
+
+        <div class="movie-actions">
+            <a href="booking.html" class="book-btn">Book Ticket</a>
+            <a href="#" class="details-btn">View Details</a>
+        </div>
+    </div>
+</div>
+
+<div class="movie-card">
+    <div class="movie-image">
+        <img src="https://cdn1.wionews.com/prod/wion/images/2025/20251127/image-1764227380468.png?imwidth=1200&imheight=900" alt="Fakt Mahilao Maate">
+    </div>
+
+    <div class="movie-info">
+        <h3>Laalo</h3>
+        <p>Comedy • Drama • 2h 19m</p>
+
+        <div class="movie-actions">
+            <a href="booking.html" class="book-btn">Book Ticket</a>
+            <a href="#" class="details-btn">View Details</a>
+        </div>
+    </div>
+</div>
+
+<div class="movie-card">
+    <div class="movie-image">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.a4gPeRsBibE34V4p5gChGAHaNK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Hellaro">
+    </div>
+
+    <div class="movie-info">
+        <h3>Dharpakad</h3>
+        <p>Drama • 2h 01m</p>
+
+        <div class="movie-actions">
+            <a href="booking.html" class="book-btn">Book Ticket</a>
+            <a href="#" class="details-btn">View Details</a>
+        </div>
+    </div>
+</div>
+
+<div class="movie-card">
+    <div class="movie-image">
+        <img src="https://img.airtel.tv/unsafe/fit-in/500x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/JOJOTV/MOVIE/69df090faeec862c0fade221/images/SQUARE/3-ekka-alpha-banner-1080x1080-e0d265c2.webp?o=production" alt="3 Ekka">
+    </div>
+
+    <div class="movie-info">
+        <h3>3 Ekka</h3>
+        <p>Comedy • Family • 2h 30m</p>
+
+        <div class="movie-actions">
+            <a href="booking.html" class="book-btn">Book Ticket</a>
+            <a href="#" class="details-btn">View Details</a>
+        </div>
+    </div>
+</div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <div class="logo-1">
+                    <i class="fas fa-film"></i>
+                    <span>CineBook</span>
+                </div>
+            <p>
+                Your ultimate destination for the latest movies
+                and unforgettable cinema experiences.
+            </p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="theaters.html">Theaters</a></li>
+                <li><a href="offers.html">Offers</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Cinema Street, City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@cinebook.com</li>
+                    </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 CineBook. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

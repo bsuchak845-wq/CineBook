@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineBook - Movie Theater & Online Ticket Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script src="js/theme.js"></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/movie-data.js" defer></script>
+    <script src="js/store.js" defer></script>
+    <script src="js/home-movies.js" defer></script>
+    <script src="js/wishlist.js" defer></script>
+    <script src="js/slider-gallery.js" defer></script>
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-film"></i>
+                    <span>CineBook</span>
+                </div>
+                <div class="nav-menu" id="primary-navigation">
+                <ul>
+                <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+                <li><a href="movies.html" class="nav-link">Movies</a></li>
+                <li><a href="theaters.html" class="nav-link">Theaters</a></li>
+                <li><a href="offers.html" class="nav-link">Offers</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="pages">
+                    <a href="login.html" class="btn-login">Login</a>
+                    <a href="register.html" class="btn-register">Register</a>
+                </div>
+                </div>
+                <button id="themeToggleBtn" class="theme-btn" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+                    <i class="fas fa-moon theme-icon theme-icon-moon" aria-hidden="true"></i>
+                    <i class="fas fa-sun theme-icon theme-icon-sun" aria-hidden="true"></i>
+                </button>
+                <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+    </header>
+    <section class="view">
+        <div class="view-overlay"></div>
+        <div class="view-content slider-slide" aria-live="polite">
+            <div class="view-text">
+                <h1>Experience Cinema Like Never Before</h1>
+                <p>Book your tickets for the latest blockbusters at CineBook. Premium screens, Dolby Atmos sound, and unforgettable experiences await you.</p>
+                <div class="view-buttons">
+                <a href="movies.html" class="btn-primary">Book Now</a>
+                <button class="btn-secondary">
+                    <i class="fas fa-play"></i> Watch Trailer   
+                </button>
+                </div>
+            </div>
+            <div class="image">
+                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800" alt="Featured Movie">
+            </div>
+        </div>
+        <button class="slider-arrow slider-prev" type="button" aria-label="Previous slide">
+            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+        </button>
+        <button class="slider-arrow slider-next" type="button" aria-label="Next slide">
+            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+        </button>
+        <div class="slider-dots" role="tablist" aria-label="Choose a slide"></div>
+    </section>
+
+    <section class="movie section">
+        <div class="section1">
+            <div class="section-title">
+                <h2>Now Showing</h2>
+                <p>Book tickets for the latest releases</p>
+            </div>
+    <div class="movie-grid">
+
+        <article class="movie-card">
+            <div class="movie-image">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.ragc0xCHEgb9ykR_tY09DQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Featured Movie">
+            </div>
+            <div class="movie-info">
+                <h3>Dhurandhar</h3>
+                <p>Action • Revenge • 2h 15m</p>
+                <div class="movie-actions">
+                    <a href="booking.html" class="book-btn">Book Ticket</a>
+                    <a href="movies.html" class="details-btn"> View Details</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="movie-card">
+            <div class="movie-image">
+                <img src="https://wallpaperaccess.com/full/9557465.jpg" alt="Action Movie">
+            </div>
+            <div class="movie-info">
+                <h3>Pushpa 2</h3>
+                <p>Action • Thriller • 2h 10m</p>
+                <div class="movie-actions">
+                    <a href="booking.html" class="book-btn">Book Ticket</a>
+                    <a href="movies.html" class="details-btn">
+                        View Details</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="movie-card">
+            <div class="movie-image">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.Ly4lo90fAI9FO-FBR_ISKgHaJQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Adventure Movie">
+            </div>
+            <div class="movie-info">
+                <h3>Adipurush</h3>
+                <p> • Adventure • 2h 50m</p>
+                <div class="movie-actions">
+                    <a href="booking.html" class="book-btn">Book Ticket</a>
+                    <a href="movies.html" class="details-btn">View Details</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="movie-card">
+            <div class="movie-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNOp5imwJSK3k8obPrmh2rIO7TOXD2oxX6IYkbFyx1w&s=10" alt="Drama Movie">
+            </div>
+            <div class="movie-info">
+                <h3>Dhamaal 4</h3>
+                <p> • Drama movie •  2h 05m</p>
+                <div class="movie-actions">
+                    <a href="booking.html" class="book-btn">Book Ticket</a>
+                    <a href="movies.html" class="details-btn">View Details</a>
+                </div>
+            </div>
+        </article>
+    </div>
+        </div>
+</section>
+
+     <section class="upcoming-movie">
+     <div class="section1">
+        <div class="section-title">
+            <h2>New Release Movie</h2>
+            <p>Get ready for the next big releases</p>
+        </div>
+        <a href="movies.html" class="view-all">View All Movies →</a>
+     </div>
+        <div class="upcoming-movie-grid">
+        <div class="upcoming-movie-card">
+            <div class="upcoming-movie-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9qDpnVQKTFw519kFFFEOWaJ9U-upbcW2s-J_PNhcpOA&s=10" alt="Upcoming Movie">
+            </div>
+            <div class="upcoming-movie-info">
+                <h3>Toxic</h3>
+                <p>Action • Adventure • 2h 20m</p>
+                 <div class="movie-actions">
+                 <a href="booking.html" class="book-btn">Book Ticket</a>
+                <a href="#" class="details-btn">View Details</a>
+            </div>
+            </div>
+        </div>
+        <div class="upcoming-movie-card">
+            <div class="upcoming-movie-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMBB7tvdT2-FgK-c9IPwW6BiVyhjJyK01oAXkzWTH1Jw&s=10" alt="Future Movie">
+                <span class="coming-soon">Coming Soon</span>
+            </div>
+            <div class="upcoming-movie-info">
+                <h3>Hanuman Ansh</h3>
+                <p>Drama • Emotional • 2h 15m</p>
+                <div class="movie-actions">
+                    <a href="booking.html" class="book-btn">Book Ticket</a>
+                    <a href="#" class="details-btn"> View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="upcoming-movie-card">
+            <div class="upcoming-movie-image">
+                <img src="https://image.tmdb.org/t/p/w500/p0qM8hhlMF5DuxHBzl2EZR6TehX.jpg" alt="New Release">
+                <span class="coming-soon">Coming Soon</span>
+            </div>
+            <div class="upcoming-movie-info">
+                <h3>Mirzapur</h3>
+                <p>Gangster • Thriller  • 2h 30m</p>
+                <div class="movie-actions">
+                    <a href="booking.html" class="book-btn">Book Ticket</a>
+                    <a href="#" class="details-btn">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="upcoming-movie-card">
+            <div class="upcoming-movie-image">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.UhAI7QN_YOMzesbjxTjfrQHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="New Release">
+                <span class="coming-soon">Coming Soon</span>
+            </div>
+            <div class="upcoming-movie-info">
+                <h3>Spider Man</h3>
+                <p>Action • Adventure • 2h 25m</p>
+                <div class="movie-actions">
+                <a href="booking.html" class="book-btn">Book Ticket</a>
+                    <a href="#" class="details-btn">View Details</a>
+                </div>
+            </div>
+            </div>
+    </div>
+</section>
+
+<section class="offers-section">
+    <div class="section-title">
+        <h2>Special Offers</h2>
+        <p>Enjoy amazing movies with exclusive offers</p>
+    </div>
+    <div class="offers-grid">
+        <div class="offer-card">
+
+            <div class="offer-icon">
+                 <i class="fas fa-calendar-alt"></i>
+            </div>
+
+            <div class="offer-content">
+
+            <h3>Weekend Special</h3>
+
+            <h4> Save More Every Weekend!</h4>
+
+            <p>
+                Enjoy exciting discounts on every Saturday and Sunday.
+                Book your favorite movies at a lower price.
+             </p>
+
+            <ul class="offer-list">
+                <li><i class="fas fa-check"></i>20% OFF on Tickets</li>
+                 <li><i class="fas fa-check"></i>Weekend Shows Only</li>
+            </ul>
+        </div>
+
+            <div class="offer-footer">
+                <button class="coupon-code">WEEKEND20</button>
+                <a href="offers.html" class="offer-btn">View Details</a>
+            </div>
+
+    </div>
+        <div class="offer-card">
+            <div class="offer-icon">
+                <i class="fas fa-user-graduate"></i>
+            </div>
+            <div class="offer-content">
+                <h3>Student Discount</h3>
+
+                <h4> Exclusive Student Savings!</h4>
+                
+                <p>
+                    Show your valid student ID and enjoy exclusive
+                    discounts on movie tickets every day.
+                </p>
+                
+                 <ul class="offer-list">
+                    <li><i class="fas fa-check"></i>15% OFF on Tickets</li>
+                    <li><i class="fas fa-check"></i>Valid Student ID Required</li>
+                </ul>
+                
+                <div class="offer-footer">
+                    <button class="coupon-code">STUDENT15</button>
+                    <a href="offers.html" class="offer-btn">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="offer-card">
+            <div class="offer-icon">
+                 <i class="fas fa-users"></i>
+            </div>
+            <div class="offer-content">
+                <h3>Family Pack</h3>
+
+            <h4> Enjoy Movies Together!</h4>
+            
+            <p>
+                Book four or more tickets together and 
+                enjoy special family discounts with free treats and great savings.
+
+            </p>
+            
+                <ul class="offer-list">
+                    <li><i class="fas fa-check"></i>30% OFF on Family Booking</li>
+                    <li><i class="fas fa-check"></i>Free Kids Combo</li>
+                </ul>
+            
+            <div class="offer-footer">
+                <button class="coupon-code">FAMILY30</button>
+                <a href="offers.html" class="offer-btn">View Details</a>
+            </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <div class="logo-1">
+                    <i class="fas fa-film"></i>
+                    <span>CineBook</span>
+                </div>
+            <p>
+                Your ultimate destination for the latest movies
+                and unforgettable cinema experiences.
+            </p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="theaters.html">Theaters</a></li>
+                <li><a href="offers.html">Offers</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Cinema Street, City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@cinebook.com</li>
+                    </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 CineBook. All Rights Reserved.</p>
+    </div>
+
+</footer>
+</body>
+</html>

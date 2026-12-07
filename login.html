@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CineBook</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script src="js/theme.js"></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/store.js" defer></script>
+    <script src="js/validation.js" defer></script>
+    <script src="js/slider-gallery.js" defer></script>
+</head>
+<body>
+     <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-film"></i>
+                    <span>CineBook</span>
+                </div>
+                <div class="nav-menu" id="primary-navigation">
+                <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="movies.html" class="nav-link">Movies</a></li>
+                <li><a href="theaters.html" class="nav-link">Theaters</a></li>
+                <li><a href="offers.html" class="nav-link">Offers</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="pages">
+                    <a href="login.html" class="btn-login">Login</a>
+                    <a href="register.html" class="btn-register">Register</a>
+                </div>
+                </div>
+                <button id="themeToggleBtn" class="theme-btn" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+                    <i class="fas fa-moon theme-icon theme-icon-moon" aria-hidden="true"></i>
+                    <i class="fas fa-sun theme-icon theme-icon-sun" aria-hidden="true"></i>
+                </button>
+                <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="login-section">
+    <div class="login-card">
+        <div class="login-header">
+            <i class="fas fa-film"></i>
+            <h2>Welcome Back</h2>
+            <p> Sign in to your CineBook account</p>
+        </div>
+        <form>
+            <div class="input-box">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" autocomplete="email" required>
+            </div>
+
+            <div class="input-box">
+                <label>Password</label>
+                <div class="password-field" style="position: relative; width: 100%;">
+                    <input type="password" placeholder="Enter your password" autocomplete="current-password" required style="padding-right: 48px;">
+                    <button class="password-toggle" type="button" aria-label="Show password" title="Show password" style="position: absolute; top: 50%; right: 10px; display: flex; width: 32px; height: 32px; align-items: center; justify-content: center; padding: 0; transform: translateY(-50%); background: transparent; border: 0; color: var(--text-muted); font-size: 16px; cursor: pointer;">
+                        <i class="fas fa-eye" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="login-options">
+                <label class="remember"><input type="checkbox">Remember Me</label>
+                <a href="#">Forgot Password?</a>
+            </div>
+            <button type="submit" class="login-btn">Login</button>
+            <p id="authFormStatus" role="status" aria-live="polite"></p>
+        </form>
+        <div class="login-divider">
+            <span>OR</span>
+        </div>
+        <p class="register-link">Don't have an account?<a href="register.html">Register</a></p>
+    </div>
+
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <div class="logo-1">
+                    <i class="fas fa-film"></i>
+                    <span>CineBook</span>
+                </div>
+            <p>
+                Your ultimate destination for the latest movies
+                and unforgettable cinema experiences.
+            </p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="theaters.html">Theaters</a></li>
+                <li><a href="offers.html">Offers</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Cinema Street, City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@cinebook.com</li>
+                    </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 CineBook. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+
+</body>
+</html>

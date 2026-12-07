@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Tickets - CineBook</title>
+     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script src="js/theme.js"></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/store.js" defer></script>
+    <script src="js/book.js" defer></script>
+    <script src="js/slider-gallery.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-film"></i>
+                    <span>CineBook</span>
+                </div>
+                <div class="nav-menu" id="primary-navigation">
+                <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="movies.html" class="nav-link">Movies</a></li>
+                <li><a href="theaters.html" class="nav-link">Theaters</a></li>
+                <li><a href="offers.html" class="nav-link">Offers</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="pages">
+                    <a href="login.html" class="btn-login">Login</a>
+                    <a href="register.html" class="btn-register">Register</a>
+                </div>
+                </div>
+                <button id="themeToggleBtn" class="theme-btn" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+                    <i class="fas fa-moon theme-icon theme-icon-moon" aria-hidden="true"></i>
+                    <i class="fas fa-sun theme-icon theme-icon-sun" aria-hidden="true"></i>
+                </button>
+                <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+</header>
+
+    <section class="booking-banner">
+    <div class="booking-banner-content">
+        <h1>Book Your Tickets</h1>
+        <p>Select your preferred theater, date, time, and seats.</p>
+    </div>
+</section>
+
+<section class="booking-movie">
+
+    <div class="booking-card">
+
+        <div class="booking-poster">
+            <img id="booking-poster" src="https://wallpaperaccess.com/full/21158959.jpg" alt="Chhaava">
+        </div>
+
+        <div class="booking-details">
+            <h2 id="booking-movie-title">Chhaava</h2>
+            <p><i class="fas fa-star"></i> 8.8/10</p>
+            <p><i class="fas fa-film"></i> Historical • Action</p>
+            <p><i class="fas fa-language"></i> Hindi</p>
+            <p><i class="fas fa-clock"></i> 2h 35m</p>
+            <p><i class="fas fa-calendar"></i> 14 February 2025</p>
+        </div>
+    </div>
+</section>
+<section class="booking-options">
+    <div class="option-box">
+        <label>Select Theater</label>
+        <select id="theaterSelect">
+            <option value="" disabled selected>-- Select Theater --</option>
+            <option value="Mukta A2 Cinemas">Mukta A2 Cinemas</option>
+            <option value="INOX Cinemas">INOX Cinemas</option>
+            <option value="Cinepolis cinema">Cinepolis cinema</option>
+            <option value="Rajhans Cinema">Rajhans Cinema</option>
+            <option value="Cosmoplex Cinema">Cosmoplex Cinema</option>
+            <option value="Galaxy Cinema Rajkot">Galaxy Cinema Rajkot</option>
+        </select>
+    </div>
+
+    <div class="option-box">
+        <label>Select Date</label>
+        <input type="date" id="dateSelect">
+    </div>
+
+    <div class="option-box">
+        <label>Select Show Time</label>
+        <select id="timeSelect">
+            <option value="" disabled selected>-- Select Time --</option>
+            <option value="10:00 AM">10:00 AM</option>
+            <option value="01:00 PM">01:00 PM</option>
+            <option value="05:00 PM">05:00 PM</option>
+            <option value="09:00 PM">09:00 PM</option>
+            <option value="10:00 PM">10:00 PM</option>
+        </select>
+    </div>
+
+     
+</section>
+
+<section class="seat-selection">
+    <h2>Select Your Seats</h2>
+    <div class="screen">SCREEN</div>
+
+    <div class="seats">
+
+        <div class="seat">A1</div>
+        <div class="seat">A2</div>
+        <div class="seat">A3</div>
+        <div class="seat">A4</div>
+        <div class="seat">A5</div>
+        <div class="seat">A6</div>
+
+        
+        <div class="seat">B1</div>
+        <div class="seat">B2</div>
+        <div class="seat">B3</div>
+        <div class="seat">B4</div>
+        <div class="seat">B5</div>
+        <div class="seat">B6</div>
+
+        
+        <div class="seat">C1</div>
+        <div class="seat">C2</div>
+        <div class="seat">C3</div>
+        <div class="seat">C4</div>
+        <div class="seat">C5</div>
+        <div class="seat">C6</div>
+
+    
+        <div class="seat">D1</div>
+        <div class="seat">D2</div>
+        <div class="seat">D3</div>
+        <div class="seat">D4</div>
+        <div class="seat">D5</div>
+        <div class="seat">D6</div>
+
+    </div>
+
+</section>
+
+<section class="booking-summary">
+    <h2>Booking Summary</h2>
+    <div class="summary-box">
+        <div class="summary-row"><span>Movie:</span> <span id="summary-movie">Chhaava</span></div>
+        <div class="summary-row"><span>Theater:</span> <span id="summary-theater">-</span></div>
+        <div class="summary-row"><span>Date:</span> <span id="summary-date">-</span></div>
+        <div class="summary-row"><span>Time:</span> <span id="summary-time">-</span></div>
+        <div class="summary-row"><span>Seats:</span> <span id="selected-seats">None</span></div>
+        <div class="summary-row"><span>Ticket Type:</span> <span>Standard</span></div>
+        <div class="summary-row"><span>Tickets:</span> <span id="ticket-count">0</span></div>
+        <div class="summary-row"><span>Price per Ticket:</span> <span>₹<span id="price-per-ticket">100</span></span></div>
+        <div class="summary-row is-hidden" id="discount-row"><span>Discount:</span> <span class="discount-value">-₹<span id="discount-amount">0</span></span></div>
+        <div class="summary-row total-row"><span>Total Amount:</span> <span>₹<span id="total-price">0</span></span></div>
+
+        <div class="offer-section">
+            <label>Apply Offer Code:</label>
+            <div class="offer-box">
+                <input type="text" id="coupon-input" placeholder="Enter offer code (e.g. CINE50)">
+                <button type="button" id="apply-coupon-btn" class="apply-btn">Apply</button>
+            </div>
+            <small id="coupon-msg" class="coupon-msg"></small>
+        </div>
+
+        <div class="summary-btns">
+            <button type="button" class="back-btn">Back</button>
+            <button type="button" class="confirm-btn">Confirm Booking</button>
+        </div>
+    </div>
+</section>
+
+<div id="ticket-modal" class="modal-overlay is-hidden">
+    <div class="ticket-modal-content">
+        <span class="close-modal-btn" id="close-modal">&times;</span>
+        
+        <div class="modal-header">
+            <div class="success-icon"><i class="fas fa-check"></i></div>
+            <h2>Booking Confirmed!</h2>
+        </div>
+
+        <div class="ticket-card">
+            <div class="ticket-header-red">
+                <h3>CineBook Ticket</h3>
+                <span class="ticket-id" id="modal-ticket-id">CB-WU639RNRG</span>
+            </div>
+
+            <div class="ticket-movie-name">
+                <small>Movie:</small>
+                <h3 id="modal-movie-title">Movie Name</h3>
+            </div>
+
+            <div class="ticket-grid">
+                <div class="ticket-box"><small>Theater:</small><p id="modal-theater">-</p></div>
+                <div class="ticket-box"><small>Date:</small><p id="modal-date">-</p></div>
+                <div class="ticket-box"><small>Time:</small><p id="modal-time">-</p></div>
+                <div class="ticket-box"><small>Seats:</small><p id="modal-seats">-</p></div>
+                <div class="ticket-box"><small>Ticket Type:</small><p>Standard</p></div>
+                <div class="ticket-box"><small>Number of Tickets:</small><p id="modal-ticket-count">0</p></div>
+                <div class="ticket-box"><small>Price per Ticket:</small><p>₹<span id="modal-price-per-ticket">100</span></p></div>
+            </div>
+
+            <div class="ticket-total-paid">
+                <span>Total Paid:</span>
+                <span class="total-paid-amount">₹<span id="modal-total-paid">0</span></span>
+            </div>
+        </div>
+
+        <div class="modal-actions">
+            <button type="button" class="btn-outline" id="print-ticket-btn"><i class="fas fa-print"></i> Print Ticket</button>
+            <button type="button" class="btn-outline" id="download-ticket-btn"><i class="fas fa-download"></i> Download Ticket</button>
+            <button type="button" class="btn-red" id="book-another-btn"><i class="fas fa-plus"></i> Book Another</button>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <div class="logo-1">
+                    <i class="fas fa-film"></i>
+                    <span>CineBook</span>
+                </div>
+            <p>
+                Your ultimate destination for the latest movies
+                and unforgettable cinema experiences.
+            </p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="theaters.html">Theaters</a></li>
+                <li><a href="offers.html">Offers</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Cinema Street, City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@cinebook.com</li>
+                    </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 CineBook. All Rights Reserved.</p>
+    </div>
+
+</footer>
+</body>
+</html>

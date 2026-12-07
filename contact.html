@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - CineBook</title>
+     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script src="js/theme.js"></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+    <script src="js/validation.js" defer></script>
+    <script src="js/slider-gallery.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-film"></i>
+                    <span>CineBook</span>
+                </div>
+                <div class="nav-menu" id="primary-navigation">
+                <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="movies.html" class="nav-link">Movies</a></li>
+                <li><a href="theaters.html" class="nav-link">Theaters</a></li>
+                <li><a href="offers.html" class="nav-link">Offers</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+                </ul>
+                <div class="pages">
+                    <a href="login.html" class="btn-login">Login</a>
+                    <a href="register.html" class="btn-register">Register</a>
+                </div>
+                </div>
+                <button id="themeToggleBtn" class="theme-btn" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+                    <i class="fas fa-moon theme-icon theme-icon-moon" aria-hidden="true"></i>
+                    <i class="fas fa-sun theme-icon theme-icon-sun" aria-hidden="true"></i>
+                </button>
+                <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+    </header>
+    <section class="booking-banner">
+    <div class="booking-banner-content">
+        <h1>Contact Us</h1>
+        <p>"Get In Touch with Cinebook"</p>
+    </div>
+    </section>
+    <section class="contact-section">
+
+    <div class="contact-info">
+
+        <h2>Get in Touch</h2>
+
+        <p>
+            Have questions or feedback? We'd love to hear from you.
+            Fill out the form and our team will get back to you as soon as possible.
+        </p>
+
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+
+            <div class="contact-text">
+                <h3>Address</h3>
+                <p>123 Cinema Street, Movie Town, CT 12345</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+            </div>
+
+            <div class="contact-text">
+                <h3>Phone</h3>
+                <p>+91 9898980001</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+
+            <div class="contact-text">
+                <h3>Email</h3>
+                <p>cinebook@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+            </div>
+
+            <div class="contact-text">
+                <h3>Hours</h3>
+                <p>Mon - Sun: 9:00 AM - 11:00 PM</p>
+            </div>
+        </div>
+
+        <div class="social-links">
+            <a href="//facebook.com/cinebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="//twitter.com/cinebook"><i class="fab fa-twitter"></i></a>
+            <a href="//instagram.com/cinebook"><i class="fab fa-instagram"></i></a>
+            <a href="//youtube.com/cinebook"><i class="fab fa-youtube"></i></a>
+        </div>
+
+    </div>
+
+
+    <div class="contact-form">
+
+        <form id="contactForm">
+
+            <label>Name *</label>
+            <input type="text" name="name" autocomplete="name" required>
+
+            <label>Email *</label>
+            <input type="email" name="email" autocomplete="email" required>
+
+            <label>Phone Number *</label>
+            <input type="tel" name="phone" placeholder="Enter your 10-digit phone number" inputmode="numeric" autocomplete="tel" required>
+
+            <label>Subject *</label>
+            <input type="text" name="subject" required>
+
+            <label>Message *</label>
+            <textarea rows="7" name="message" required></textarea>
+
+            <button type="submit">Send Message</button>
+            <p id="contactFormStatus" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</section>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <div class="logo-1">
+                    <i class="fas fa-film"></i>
+                    <span>CineBook</span>
+                </div>
+            <p>
+                Your ultimate destination for the latest movies
+                and unforgettable cinema experiences.
+            </p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="theaters.html">Theaters</a></li>
+                <li><a href="offers.html">Offers</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Cinema Street, City</li>
+                        <li><i class="fas fa-phone"></i> +91 9898980001</li>
+                        <li><i class="fas fa-envelope"></i> cinebook@gmail.com</li>
+                    </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 CineBook. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

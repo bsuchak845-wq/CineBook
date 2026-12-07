@@ -1,0 +1,360 @@
+:root,
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --bg-body: #121212;
+    --bg-nav: #121212;
+    --bg-footer: #121212;
+    --bg-card: #111116;
+    --bg-surface: #1b1b1b;
+    --bg-surface-2: #1c1c1c;
+    --bg-panel: #1f1f1f;
+    --bg-auth: #0f0f0f;
+    --bg-offer-box: #151515;
+    --bg-modal: #181818;
+    --bg-ticket: #111111;
+    --bg-ticket-box: #222222;
+    --bg-input: #111111;
+    --bg-input-2: #121212;
+    --bg-field: #2a2a2a;
+    --bg-chip: #2d2d2d;
+    --bg-chip-2: #333333;
+    --bg-social: #242424;
+
+    --text: #ffffff;
+    --text-muted: #b5b5bd;
+    --text-soft: #cfcfcf;
+    --text-body: #dddddd;
+    --text-faint: #888888;
+    --text-subtle: #aaaaaa;
+
+    --border: #25252d;
+    --border-2: #2d2d2d;
+    --border-input: #3a3a3a;
+    --border-ghost: #44444d;
+    --border-soft: #333333;
+    --border-auth: #333333;
+    --border-strong: #666666;
+
+    --ghost-hover-bg: #ffffff;
+    --ghost-hover-text: #0b0b0f;
+
+    --screen-bg: #ffffff;
+    --screen-text: #000000;
+    --seat-booked-bg: #666666;
+    --seat-booked-text: #ffffff;
+
+    --overlay: rgba(0, 0, 0, 0.85);
+    --sh-card-hover: 0 10px 30px rgba(0, 0, 0, 0.6);
+    --sh-booking: 0 0 20px rgba(0, 0, 0, 0.4);
+    --sh-auth: 0 15px 40px rgba(0, 0, 0, 0.45);
+    --sh-contact: 0 15px 40px rgba(0, 0, 0, 0.35);
+    --sh-theater: 0 8px 25px rgba(0, 0, 0, 0.4);
+    --sh-modal: 0 10px 30px rgba(0, 0, 0, 0.8);
+    --sh-flat: none;                                                               
+    --ring-field: none;                                                              
+
+    --success: #4cd137;
+    --error: #ff4757;
+    --theme-icon-sun: #f5a623;
+}
+
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    --bg-body: #f4f5f7;
+    --bg-nav: #f4f5f7;                                                                             
+    --bg-footer: #f4f5f7;
+    --bg-card: #ffffff;
+    --bg-surface: #ffffff;
+    --bg-surface-2: #ffffff;
+    --bg-panel: #ffffff;
+    --bg-auth: #eceef2;
+    --bg-offer-box: #f1f2f5;
+    --bg-modal: #ffffff;
+    --bg-ticket: #f4f5f7;
+    --bg-ticket-box: #e9ebef;
+    --bg-input: #ffffff;
+    --bg-input-2: #ffffff;
+    --bg-field: #f1f2f5;
+    --bg-chip: #e3e6eb;
+    --bg-chip-2: #e3e6eb;
+    --bg-social: #e8eaee;
+
+    --text: #14141a;
+    --text-muted: #5a5f6b;
+    --text-soft: #454a55;
+    --text-body: #3b404b;
+    --text-faint: #7a808c;
+    --text-subtle: #5a5f6b;
+
+    --border: #e1e4ea;
+    --border-2: #e3e6eb;
+    --border-input: #cdd2da;
+    --border-ghost: #c4c9d2;
+    --border-soft: #d9dde4;
+    --border-auth: #cdd2da;
+    --border-strong: #b4bac4;
+
+    --ghost-hover-bg: #14141a;
+    --ghost-hover-text: #ffffff;
+
+    --screen-bg: #14141a;
+    --screen-text: #ffffff;
+    --seat-booked-bg: #c9cdd5;
+    --seat-booked-text: #7a808c;
+
+    --overlay: rgba(10, 10, 15, 0.6);
+    --sh-card-hover: 0 10px 30px rgba(20, 24, 40, 0.16);
+    --sh-booking: 0 4px 22px rgba(20, 24, 40, 0.10);
+    --sh-auth: 0 15px 40px rgba(20, 24, 40, 0.12);
+    --sh-contact: 0 12px 34px rgba(20, 24, 40, 0.10);
+    --sh-theater: 0 6px 22px rgba(20, 24, 40, 0.12);
+    --sh-modal: 0 10px 30px rgba(20, 24, 40, 0.25);
+    --sh-flat: 0 4px 18px rgba(20, 24, 40, 0.08);
+    --ring-field: inset 0 0 0 1px #cdd2da;
+
+    --success: #1e9e3a;
+    --error: #d62839;
+    --theme-icon-sun: #e08a00;
+}
+
+:root.theme-transition,
+:root.theme-transition *,
+:root.theme-transition *::before,
+:root.theme-transition *::after {
+    transition: background-color .35s ease, color .35s ease,
+                border-color .35s ease, box-shadow .35s ease,
+                fill .35s ease !important;
+}
+
+.theme-btn {
+    position: relative;
+    flex: 0 0 auto;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border-ghost);
+    border-radius: 8px;
+    font-size: 17px;
+    line-height: 1;
+    cursor: pointer;
+    overflow: hidden;
+    transition: border-color .3s ease, color .3s ease, background-color .3s ease, transform .2s ease;
+}
+.theme-btn:hover {
+    border-color: #e50914;
+    color: #e50914;
+}
+.theme-btn:active { transform: scale(.94); }
+.theme-btn:focus-visible {
+    outline: 2px solid #e50914;
+    outline-offset: 2px;
+}
+.theme-btn .theme-icon {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform .45s ease, opacity .3s ease;
+}
+.theme-btn .theme-icon-sun { color: var(--theme-icon-sun); }
+
+:root:not([data-theme="light"]) .theme-btn .theme-icon-sun,
+:root[data-theme="light"] .theme-btn .theme-icon-moon {
+    opacity: 0;
+    transform: rotate(-90deg) scale(.4);
+}
+:root:not([data-theme="light"]) .theme-btn .theme-icon-moon,
+:root[data-theme="light"] .theme-btn .theme-icon-sun {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+}
+
+@media (max-width: 768px) {
+    .nav-container { position: relative; }
+    .theme-btn { position: absolute; top: 0; right: 0; width: 36px; height: 36px; font-size: 15px; }
+}
+
+html { background-color: var(--bg-body); }
+body { background-color: var(--bg-body); color: var(--text); }
+
+.navbar { background-color: var(--bg-nav); border-bottom-color: var(--border); }
+.nav-container .nav-link { color: var(--text); }
+.pages a { color: var(--text); }
+.pages a:hover { color: #ffffff; }
+
+.section-title h2 { color: var(--text); }
+.section-title p { color: var(--text-muted); }
+
+.movie-card,
+.upcoming-movie-card { background-color: var(--bg-card); border-color: var(--border); }
+.movie-card:hover,
+.upcoming-movie-card:hover { box-shadow: var(--sh-card-hover); }
+.movie-info p,
+.upcoming-movie-info p { color: var(--text-muted); }
+
+.details-btn { color: var(--text); border-color: var(--border-ghost); }
+.details-btn:hover,
+.upcoming-movie-info .details-btn:hover {
+    background-color: var(--ghost-hover-bg);
+    color: var(--ghost-hover-text);
+}
+
+.offer-card { background: var(--bg-surface-2); border-color: var(--border-2); }
+.offer-card:hover { border-color: #e50914; }
+.offer-content h3 { color: var(--text); }
+.offer-content p { color: var(--text-soft); }
+.offer-list li { color: var(--text-body); }
+
+.footer { background-color: var(--bg-footer); border-top-color: var(--border); }
+.footer-section h3 { color: var(--text); }
+.footer-section p,
+.footer-section ul li a,
+.footer-bottom p { color: var(--text-muted); }
+.footer-section ul li a:hover { color: #e50914; }
+.footer-bottom { border-top-color: var(--border); }
+
+.movies-banner { border-bottom-color: var(--border); }
+.movie-search { background: var(--bg-panel); }
+.search-bar input,
+.filter-box select {
+    background: var(--bg-input-2);
+    color: var(--text);
+    border-color: var(--border-input);
+}
+.search-bar input::placeholder { color: var(--text-faint); }
+.search-bar input:focus,
+.filter-box select:focus { border-color: #e50914; }
+.filter-box label { color: var(--text-soft); }
+.reset-btn { background: var(--bg-input-2); color: var(--text-soft); border-color: var(--border-input); }
+.reset-btn:hover { background: #e50914; color: #ffffff; border-color: #e50914; }
+.filter-box select option { background: var(--bg-input-2); color: var(--text); }
+
+.booking-card { background: var(--bg-surface); box-shadow: var(--sh-booking); }
+.booking-details h2 { color: var(--text); }
+.booking-details p { color: var(--text-soft); }
+.option-box { background: var(--bg-surface); }
+.option-box label { color: var(--text); }
+.option-box select,
+.option-box input { background: var(--bg-field); color: var(--text); box-shadow: var(--ring-field); }
+
+.seat-selection h2 { color: var(--text); }
+.screen { background: var(--screen-bg); color: var(--screen-text); }
+.seat { background: var(--bg-chip); color: var(--text); }
+.seat:hover { background: #e50914; color: #ffffff; }
+.seat.selected { background: #e50914; color: #ffffff; }
+.seat.booked { background: var(--seat-booked-bg); color: var(--seat-booked-text); }
+
+.summary-box { background: var(--bg-panel); box-shadow: var(--sh-flat); }
+.summary-box h2 { color: var(--text); }
+.summary-row { color: var(--text-body); border-bottom-color: var(--border-2); }
+.summary-row span:first-child { color: var(--text-subtle); }
+.summary-row span:last-child { color: var(--text); }
+.total-row span:last-child { color: #e50914 !important; }
+.offer-section { background: var(--bg-offer-box); }
+.offer-section label { color: var(--text-soft); }
+.offer-box input { background: var(--bg-field); color: var(--text); border-color: var(--border-ghost); }
+.back-btn { color: var(--text); border-color: var(--border-strong); }
+.back-btn:hover { background: var(--bg-chip-2); }
+
+.modal-overlay { background: var(--overlay); }
+.ticket-modal-content { background: var(--bg-modal); color: var(--text); box-shadow: var(--sh-modal); }
+.close-modal-btn { color: var(--text-faint); }
+.close-modal-btn:hover { color: var(--text); }
+.ticket-card { background: var(--bg-ticket); border-color: var(--border-2); }
+.ticket-movie-name { border-bottom-color: var(--border-soft); }
+.ticket-movie-name small { color: var(--text-faint); }
+.ticket-movie-name h3 { color: var(--text); }
+.ticket-box { background: var(--bg-ticket-box); }
+.ticket-box small { color: var(--text-subtle); }
+.ticket-box p { color: var(--text); }
+.ticket-total-paid { background: var(--bg-modal); border-top-color: var(--border-2); }
+.btn-outline { color: var(--text); border-color: var(--border-ghost); }
+.btn-outline:hover { background: var(--bg-chip-2); }
+
+.theater-card { background: var(--bg-surface-2); box-shadow: var(--sh-theater); }
+.theater-card:hover { box-shadow: 0 12px 30px rgba(229, 9, 20, .35); }
+.theater-info h3 { color: var(--text); }
+.theater-info p { color: var(--text-soft); }
+.timings button { background: var(--bg-chip-2); color: var(--text); }
+.timings button:hover,
+.timings button:focus { background: #e50914; color: #ffffff; }
+
+.about-content h2 { color: var(--text); }
+.about-content p { color: var(--text-soft); }
+.choose-card { background: var(--bg-surface); border-color: var(--border-2); box-shadow: var(--sh-flat); }
+.choose-card:hover { border-color: #e50914; }
+.choose-card h3 { color: var(--text); }
+.choose-card p { color: var(--text-soft); }
+.about-cta { background: var(--bg-surface); box-shadow: var(--sh-flat); }
+.about-cta h2 { color: var(--text); }
+.about-cta p { color: var(--text-soft); }
+
+.contact-info h2 { color: var(--text); }
+.contact-info > p { color: var(--text-muted); }
+.contact-text h3 { color: var(--text); }
+.contact-text p { color: var(--text-muted); }
+.social-links a { background: var(--bg-social); color: var(--text); }
+.social-links a:hover { background: #e50914; color: #ffffff; }
+.contact-form { background: var(--bg-panel); border-color: var(--border-2); box-shadow: var(--sh-contact); }
+.contact-form label { color: var(--text); }
+.contact-form input,
+.contact-form textarea { background: var(--bg-input); color: var(--text); border-color: var(--border-input); }
+.contact-form input:focus,
+.contact-form textarea:focus { border-color: #e50914; }
+
+.login-section,
+.register-section { background: var(--bg-auth); }
+.login-card,
+.register-card { background: var(--bg-surface); border-color: var(--border-2); box-shadow: var(--sh-auth); }
+.login-header h2,
+.register-header h2 { color: var(--text); }
+.login-header p,
+.register-header p { color: var(--text-muted); }
+.input-box label,
+.register-section .input-box label { color: var(--text); }
+.input-box input,
+.register-section .input-box input { background: var(--bg-input); color: var(--text); border-color: var(--border-auth); }
+.input-box input:focus,
+.register-section .input-box input:focus { border-color: #e50914; }
+.remember { color: var(--text-soft); }
+.login-divider::before,
+.login-divider::after,
+.register-divider::before,
+.register-divider::after { background: var(--border-soft); }
+.login-divider span,
+.register-divider span { background: var(--bg-surface); color: var(--text-faint); }
+.register-link,
+.login-link { color: var(--text-muted); }
+
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+    -webkit-text-fill-color: var(--text);
+    -webkit-box-shadow: 0 0 0 1000px var(--bg-input) inset;
+}
+
+input,
+select,
+textarea {
+    color: var(--text);
+    color-scheme: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--text-faint);
+    opacity: 1;
+}
+
+select option {
+    background-color: var(--bg-input);
+    color: var(--text);
+}
